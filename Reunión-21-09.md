@@ -2,7 +2,7 @@ Estuvimos presentes:
 Carla Antonini, 
 Cintia Osorio Duarte, 
 Jesús Fernando Torres,
-Ricardo ## (completar apellido),
+Ricardo Apfelbaum,
 Yamila Cáceres,
 Francisco Martinez, Emilio Vera: 
 
