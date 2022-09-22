@@ -1,6 +1,23 @@
-Estuvimos presentes Carla Antonini, Cintia Osorio Duarte, Jesús Fernando Torres, Ricardo, Yamila Cáceres, Francisco Martinez, Emilio Vera: 
+Estuvimos presentes:
+Carla Antonini, 
+Cintia Osorio Duarte, 
+Jesús Fernando Torres,
+Ricardo ## (completar apellido),
+Yamila Cáceres,
+Francisco Martinez, Emilio Vera: 
 
-Conversamos acerca de que funcionalidades que necesita cumplir la página de diseño de ropa 3d, en la que el usuario pueda acceder a diversos tipos de ropa, modelos, tallas, etc. Se realizaron issues y se dio acceso a los miembros dentro del repositorio para asignar tareas.
+1) Conversamos acerca de los requerimientos y funcionalidades que necesita cumplir la página de diseño de indumentaria y accesorios 3d:
 
-Pusimos orden a las tareas que vamos realizando, adjuntamos un doc acerca de las tareas.
-Se programa proxima reunion por meet, para el proximo sábado 24/09. 
+ El usuario deberá poder acceder a la compra de diversos tipos indumentaria y accesorios a través de la registración en nuestro sitio. El usuario podrá ingresar sus datos para que la prenda seleccionada sea a medida.
+
+Encontrará diferentes modelos y opciones para "customizar" su selección (Los modelos serán masculinos, femeninos y unisex) y consistirán en una minusciosa selección de diferentes diseñadores.
+
+2) Se les dio acceso -sincrónicamente- a los miembros que deberán trabajar dentro del repositorio  y dentro de la wiki, 
+
+3) Se escribieron las primeras tareas.
+
+4) Se jerarquizó y ordenó (Lógica y cronológicamente) las tareas que se irán realizando,
+
+5) Adjuntamos este documento como resumen de la reunión de hoy (día 21/09/2022 18:00 a 20:00 hs)
+
+6) Se programó la proxima reunion por meet para el proximo sábado 24/09/2022. Horario a confirmar.
