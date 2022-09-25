@@ -43,4 +43,4 @@ README
 
 6-Se pregunto sobre terminos que nos son desconocidos a todos los miembros y se llego a un entendimiento sobre el significado y aclaracion sobre las dudas tanto en el meet como en el grupo de whattsapp.
 
-Dia 7 Domingo 25/09/2022
+Dia 7 Domingo 25/09/2022, se modifico el Readme para que graficamente aparezca Resumen del proyecto, Con integrantes del grupo y sus github
