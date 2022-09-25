@@ -14,7 +14,7 @@ Dia 5 Viernes 23/09/2022
 Se sugieren orden para organizar   las tareas a realizar como el mapa del sitio , la investigacion de paginas similares, requerimientos ,la redaccion de user stories, como tambien estar atentos a los sincronicos mediantes resumenes para estar informados de los cambios que pueden llegar a surgir.
 Como tambien apoyarnos como grupo en cuanto a el manejo de las herramientas a utilizar.
 
-Dia 6 Sabado 24/09/2022 Spring Planning meeting  horario 18.30
+Dia 6 Sabado 24/09/2022 Daily scrum meeting  horario 18.30
 Nos reunimos hoy Carla Antonini, Cintia Osorio Duarte,Ricardo Apfelbaum y Emilio Vera.
 
 1-Se conversó sobre los pasos a seguir con respecto al proyecto.
