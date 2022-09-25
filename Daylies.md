@@ -1,0 +1,46 @@
+Dia 1 Lunes 19/09/2022
+Se tomo conocimiento de todos los miembros sobre el proyecto aceptado por los docentes, se notificara a la docente sobre el proyecto con mas detalles para aclarar unos puntos que quedaron confusos . Se toma la decision de programar un meet grupal para establecer prioridades sobre el proyecto ademas de lo explayado en el grupo de whatsapp.
+ 
+Dia 2 Martes 20/09/2022
+En el grupo de whatsapp se sugiere horario en el cual se puede reunir la mayor cantidad de miembros para tener mayor comunicacion. Se recuerda las actividades a realizar como el sprint 0. 
+
+Dia 3 Miercoles 21/09/2022 Sprint Planning Meeting horario 18.30
+Se realiza la reunion a las 18.30. 
+
+Dia 4 Jueves 22/09/2022
+Se crea las paginas de Wiki , se agegan issues en el github , como tambien material y herramientas para trabajar en forma colaborativa.Se modifico el readme. En forma offline.
+
+Dia 5 Viernes 23/09/2022
+Se sugieren orden para organizar   las tareas a realizar como el mapa del sitio , la investigacion de paginas similares, requerimientos ,la redaccion de user stories, como tambien estar atentos a los sincronicos mediantes resumenes para estar informados de los cambios que pueden llegar a surgir.
+Como tambien apoyarnos como grupo en cuanto a el manejo de las herramientas a utilizar.
+
+Dia 6 Sabado 24/09/2022 Spring Planning meeting  horario 18.30
+Nos reunimos hoy Carla Antonini, Cintia Osorio Duarte,Ricardo Apfelbaum y Emilio Vera.
+
+1-Se conversó sobre los pasos a seguir con respecto al proyecto.
+Sobre la división de las tareas en cuanto a la búsqueda de datos como por ejemplo.
+
+2-Buscar referencias para tener modelos de lo siguiente mediante screenshot:
+Listado
+Filtros
+Menues
+Iconos
+Formularios
+3-Crear carpetas sobre los siguientes temas:
+Proyectos →con ejemplos de mapas de sitios.
+Bibliografía referencial.
+Imágenes→con subcarpetas que contengan los productos que se ofrecerán en un futuro, sitios web  de referencia o de ejemplo,iconos.
+4-Se asignaron tareas a miembros en el github, como también se recordó que cada uno trabaje en su rama personal.
+5-Se habló sobre cómo quedará ordenado el main en github, con acceso a los documentos a medida que la recolección de datos siga su curso.
+1-DOCUMENTACIÓN
+2-IMÁGENES
+2-II-IMAGENES-DE-SITIOS_REFERENCIA
+2-I-ICONOS_SITIO
+2_III_MODELOS_MAPAS_DE_SITIO
+2_IV_IMAGENES_PRODUCTOS_SITIO
+3_PROCESOS_DEL_PROYECTO
+README
+
+6-Se pregunto sobre terminos que nos son desconocidos a todos los miembros y se llego a un entendimiento sobre el significado y aclaracion sobre las dudas tanto en el meet como en el grupo de whattsapp.
+
+Dia 7 Domingo 25/09/2022
