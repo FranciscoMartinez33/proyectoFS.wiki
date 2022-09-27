@@ -5,3 +5,4 @@ Propuestas de nombres:
 * TenDevs (Fernando)
 * 3dclothes (Emilio  A .Vera)
 * ProgramandoIdeas (Francisco Martinez)
+* TrucoDev (Martiniano J. Lurgo)
