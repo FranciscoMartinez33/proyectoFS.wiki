@@ -1,21 +1,21 @@
-Dia 1 Lunes 19/09/2022
-Se tomo conocimiento de todos los miembros sobre el proyecto aceptado por los docentes, se notificara a la docente sobre el proyecto con mas detalles para aclarar unos puntos que quedaron confusos . Se toma la decision de programar un meet grupal para establecer prioridades sobre el proyecto ademas de lo explayado en el grupo de whatsapp.
+**Dia 1 Lunes 19/09/2022**
+Se tomó conocimiento de todos los miembros sobre el proyecto aceptado por los docentes, se notificara a la docente sobre el proyecto con mas detalles para aclarar unos puntos que quedaron confusos . Se toma la decisión de programar un meet grupal para establecer prioridades sobre el proyecto además de lo explayado en el grupo de whatsapp.
  
-Dia 2 Martes 20/09/2022
-En el grupo de whatsapp se sugiere horario en el cual se puede reunir la mayor cantidad de miembros para tener mayor comunicacion. Se recuerda las actividades a realizar como el sprint 0. 
+**Dia 2 Martes 20/09/2022**
+En el grupo de whatsapp se sugiere horario en el cual se puede reunir la mayor cantidad de miembros para tener mayor comunicación. Se recuerda las actividades a realizar como el sprint 0. 
 
-Dia 3 Miercoles 21/09/2022 Sprint Planning Meeting horario 18.30
-Se realiza la reunion a las 18.30. 
+**Dia 3 Miércoles 21/09/2022** Sprint Planning Meeting horario 18.30
+Se realiza la reunión a las 18.30. 
 
-Dia 4 Jueves 22/09/2022
-Se crea las paginas de Wiki , se agegan issues en el github , como tambien material y herramientas para trabajar en forma colaborativa.Se modifico el readme. En forma offline.
+**Dia 4 Jueves 22/09/2022**
+Se crea las paginas de Wiki, se agregan issues en el github, como también material y herramientas para trabajar en forma colaborativa. Se modifico el readme. En forma offline.
 
-Dia 5 Viernes 23/09/2022
-Se sugieren orden para organizar   las tareas a realizar como el mapa del sitio , la investigacion de paginas similares, requerimientos ,la redaccion de user stories, como tambien estar atentos a los sincronicos mediantes resumenes para estar informados de los cambios que pueden llegar a surgir.
-Como tambien apoyarnos como grupo en cuanto a el manejo de las herramientas a utilizar.
+**Dia 5 Viernes 23/09/2022**
+Se sugieren orden para organizar   las tareas a realizar como el mapa del sitio , la investigación de paginas similares, requerimientos ,la redacción de user stories, como también estar atentos a los sincrónicos mediante resúmenes para estar informados de los cambios que pueden llegar a surgir.
+Como también apoyarnos como grupo en cuanto a el manejo de las herramientas a utilizar.
 
-Dia 6 Sabado 24/09/2022 Daily scrum meeting  horario 18.30
-Nos reunimos hoy Carla Antonini, Cintia Osorio Duarte,Ricardo Apfelbaum y Emilio Vera.
+**Dia 6 Sábado 24/09/2022** Daily scrum meeting  horario 18.30
+Nos reunimos hoy Carla Antonini, Cintia Osorio Duarte, Ricardo Apfelbaum y Emilio Vera.
 
 1-Se conversó sobre los pasos a seguir con respecto al proyecto.
 Sobre la división de las tareas en cuanto a la búsqueda de datos como por ejemplo.
@@ -43,5 +43,9 @@ README
 
 6-Se pregunto sobre terminos que nos son desconocidos a todos los miembros y se llego a un entendimiento sobre el significado y aclaracion sobre las dudas tanto en el meet como en el grupo de whattsapp.
 
-Dia 7 Domingo 25/09/2022, se modifico el Readme para que graficamente aparezca Resumen del proyecto, Con integrantes del grupo y sus github.
+**Dia 7 Domingo 25/09/2022**
+Se modifico el Readme para que graficamente aparezca Resumen del proyecto, Con integrantes del grupo y sus github.
 ademas se crearon las carpetas necesarias para comenzar a guardar las imagenes,incluyendo ya algunas direcciones url.
+
+**Día 8 Lunes 26/09/2022**
+Se agregaron imágenes de sitios de referencia (menú, página de producto, carrito, etc.) en las carpetas correspondientes.
