@@ -49,3 +49,9 @@ ademas se crearon las carpetas necesarias para comenzar a guardar las imagenes,i
 
 **Día 8 Lunes 26/09/2022**
 Se agregaron imágenes de sitios de referencia (menú, página de producto, carrito, etc.) en las carpetas correspondientes.
+
+**Dia 9 Martes 27/09/2022  
+Se agregaron imagenes de sitios de referecia. Se compartio en el grupo de whatsapp informacion sobre otras dos paginas de referencia. Se resolvieron dudas sobre como subir el material a las respectivas carpetas dentro del repositorio.
+
+**Dia 10 Miercoles 28/09/2022
+Se agregan imagenes de sitios  de referencia (galeria de ropa divida por genero, menu, contacto). Se agrega el repositorio de un miembro al readme. 
