@@ -55,3 +55,18 @@ Se agregaron imagenes de sitios de referecia. Se compartio en el grupo de whatsa
 
 **Dia 10 Miercoles 28/09/2022
 Se agregan imagenes de sitios  de referencia (galeria de ropa divida por genero, menu, contacto). Se agrega el repositorio de un miembro al readme. 
+
+**Dia 11 Jueves 29/09/2022
+No hubo actividad grupal en el whatsapp.
+
+**Dia 12 Viernes 30/09/2022
+Se suspendio el meet por no coincidir los horarios debido a examenes.
+
+**Dia 13 Sabado 1/10/2022 
+Se exponen dudas sobre hacer merche y se explica como hacerlo. En el grupo de Whatsapp.
+
+**Dia 14 Domingo 2/10/2022
+Se hablo sobre ejemplos de mapas de sitio.
+
+**Dia 15 Lunes 3/10/2022 
+Se generaron Issues , se colocaron en el product backlog. Se asento una Sprint retrospective meeting.
