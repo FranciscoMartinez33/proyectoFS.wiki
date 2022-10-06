@@ -70,3 +70,6 @@ Se hablo sobre ejemplos de mapas de sitio.
 
 **Dia 15 Lunes 3/10/2022 
 Se generaron Issues , se colocaron en el product backlog. Se asento una Sprint retrospective meeting.
+
+**Dia 16 Lunes 6/10/2022 
+Se realizo charla grupal por WhatsApp, y se empezó la coordinación reunion Meet
