@@ -32,9 +32,11 @@ Inventamos 5 usuarios con estos datos para Base de datos con estos campos:
 
 Se dividieron tareas entre los integrantes de la reunión:
 Arranca Index
-Finalización Mapa
 Querys para BD
 Recolección imágenes para sitio
+
+
+Opcional junto a desarrollo de Index: Agregado de categoría al Mapa de sitio
 
 
 https://www.google.com/search?q=uml+java&rlz=1C5CHFA_enIT889IT889&oq=uml+java&aqs=chrome..69i57j0i512l4j0i22i30l5.2320j0j9&sourceid=chrome&ie=UTF-8
