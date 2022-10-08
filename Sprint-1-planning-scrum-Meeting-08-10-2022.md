@@ -12,7 +12,7 @@ Consultas sobre el proyecto
 3- Modelado ¿qué modelado pretenden? El DER que vimos en BD ¿o UML?4- ¿La navegabilidad se refiere a las secciones?¿Tienen que estar desarrolladas?
 
 Consultas sobre el material:
-Docente: Iba subir un video de 15min. Consultar sobre el material apra mvc
+Docente: Iba subir un video de 15min. Consultar sobre el material apra mvc (Consultó Emi, Vera)
 
 
 
