@@ -1,4 +1,4 @@
-Se reunieron los siguientes integrantes: Carla Antonini, Ricardo Apfelbaum, Yamila Cáceres, Cintia Osorio Duarte, Francisco Martinez, Juan Narvaez, Carlos Jesús Fernando Torres,  Emilio Vera:
+Se reunieron los siguientes integrantes: Carla Antonini, Ricardo Apfelbaum, Yamila Cáceres, Cintia Osorio Duarte, Francisco Martinez, Juan Narvaez, Carlos Jesús Fernando Torres, Emilio Vera, :
 
 15:30 a 17 hs
 
