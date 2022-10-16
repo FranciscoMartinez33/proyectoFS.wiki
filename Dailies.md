@@ -96,7 +96,7 @@ En el grupo de Whatsap se ultiman los detalles de er, mvc ,front y back end. Se 
 **Dia 23 Sabado 15/10/2022
 Sprint 1 Planning Scrum Meeting (15 10 2022) apartado especial en la wiki.
 https://github.com/FranciscoMartinez33/proyectoFS/wiki/Sprint-1-Planning-Scrum-Meeting-(15-10-2022).
-
+Se toma conocimiento por el grupo de whatsapp que integrantes ya no siguen en el proyecto.
 **Dia 24 
 
 
