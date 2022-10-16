@@ -72,4 +72,28 @@ Se hablo sobre ejemplos de mapas de sitio.
 Se generaron Issues , se colocaron en el product backlog. Se asento una Sprint retrospective meeting.
 
 **Dia 16 Lunes 6/10/2022 
-Se realizo charla grupal por WhatsApp, y se empezó la coordinación reunion Meet
+Se realizo charla grupal por WhatsApp, y se empezó la coordinación reunion Meet.
+
+**Dia 17 Martes 7/10/2022
+Se realizo charla grupal en whatsapp para asignar dia de la reunion por meet, tomando el dia 8 del corriente como dia con horario a confirmar.Se toma conocimiento de la devolucion del sprint 0. Se habla de lo expuesto en clases sobre mvc. Como tambien la fecha de cierre del sprint 1.
+
+**Dia 18 Miercoles 8/10/2022 Sprint 1 Planning Scrum Meeting
+Se realizo un apartado especial con lo acordado durante el meet dentro de la wiki.
+https://github.com/FranciscoMartinez33/proyectoFS/wiki/Sprint-1-Planning-Scrum-Meeting-(08-10-2022).
+
+**Dia 19 Viernes 10/10/2022 
+Se crean issues para la division de trabajo segun lo acordado en el meet, index, base de datos, busqueda de imagenes. Se toman en cuenta nuevamente las devoluciones del sprint 0. Se toma contacto con los integrantes del grupo que no estan activos mediante el grupo de whatsapp.
+
+**Dia 20 Sabado 11/10/2022
+Se toma conocimiento mediante el grupo de Whatsapp sobre los avances en el front.Se toma notacion sobre los componentes del formulario , tambien se sigue con el modelo relacional. Se dejan aclaraciones en el repositorio en la carpeta back End.
+
+**Dia 21  Martes 13/10/2022 
+Se realizo un meet entre Antonini Carla y Osorio Duarte Cintia sobre las muestras de imagenes recolectadas para el proyecto, Antonini, Carla aclara temas sobre github a Osorio Duarte Cintia sobre la manera correcta de realizar pull resquest utilizando github desk.
+
+**Dia 22 Miercoles 14/10/2022
+En el grupo de Whatsap se ultiman los detalles de er, mvc ,front y back end. Se pone fecha para realizar un meet grupal para ver los avances del sprint 1.
+
+
+
+
+
