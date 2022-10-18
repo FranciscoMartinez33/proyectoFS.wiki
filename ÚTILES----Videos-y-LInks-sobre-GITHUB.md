@@ -17,4 +17,10 @@ Ver video adjunto debajo
 
 [https://github.com/desktop/desktop/issues/7395](https://github.com/desktop/desktop/issues/7395)
 
+***** VIDEO SOBRE REFLOG EN GIT ***** 
 
+[https://www.youtube.com/watch?v=DaphRnz2pb0](https://www.youtube.com/watch?v=DaphRnz2pb0)
+
+***** VIDEO SOBRE GIT IGNORE EN GIT ***** 
+
+[https://www.youtube.com/watch?v=Ikf7hjMDmzw&t=19s](https://www.youtube.com/watch?v=Ikf7hjMDmzw&t=19s)
