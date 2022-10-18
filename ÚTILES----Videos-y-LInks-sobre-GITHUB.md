@@ -1,3 +1,10 @@
+**** AGREGAR ARCHIVOS EN GIT ****
+
+PÁGINA WEB
+
+[https://devconnected.com/how-to-git-add-all-files/#:~:text=The%20easiest%20way%20to%20add,%E2%80%9D%20option%20for%20%E2%80%9Call%E2%80%9D.&text=In%20this%20case%2C%20the%20new,to%20your%20Git%20staging%20area.](https://devconnected.com/how-to-git-add-all-files/#:~:text=The%20easiest%20way%20to%20add,%E2%80%9D%20option%20for%20%E2%80%9Call%E2%80%9D.&text=In%20this%20case%2C%20the%20new,to%20your%20Git%20staging%20area.)
+
+
 ***** VIDEO SOBRE RESOLUCIÓN DE CONFLICTOS EN GIT ***** 
 
 [https://www.youtube.com/watch?v=CzOj076YGRY](https://www.youtube.com/watch?v=CzOj076YGRY)
