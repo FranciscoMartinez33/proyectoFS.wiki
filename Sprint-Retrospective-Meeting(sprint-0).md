@@ -1,2 +1,0 @@
-El día de la fecha,03/10/2022, tuvo lugar la reunion de todo el equipo con el objetivo de documentar que funciono y que no durante este primer sprint.
-Centrándonos en lo que salió bien, logramos una buena y fluida comunicación entre todos los integrantes del development team. Se debe mejorar para la próxima iteración el trabajo en sub-grupos.
