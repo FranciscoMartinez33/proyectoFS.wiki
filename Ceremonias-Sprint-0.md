@@ -61,6 +61,10 @@ Se programó la próxima reunión por meet para el próximo sábado 24/09/2022. 
 
 **Dia 15 Lunes 3/10/2022** Se generaron Issues , se colocaron en el product backlog. Se asento una Sprint retrospective meeting.
 
+**Dia 16 Jueves 6/10/2022** Se realizo charla grupal por WhatsApp, y se empezó la coordinación reunion Meet.
+
+**Dia 17 Viernes 7/10/2022** Se realizo charla grupal en whatsapp para asignar dia de la reunion por meet, tomando el dia 8 del corriente como dia con horario a confirmar.Se toma conocimiento de la devolucion del sprint 0. Se habla de lo expuesto en clases sobre mvc. Como tambien la fecha de cierre del sprint 1.
+
 ## Retrospective meeting
 
 El día de la fecha, 03/10/2022, tuvo lugar la reunión de todo el equipo con el objetivo de documentar qué funcionó y qué no durante este primer sprint. El siguiente enlace lleva a un tablero que resume los puntos centrales.
