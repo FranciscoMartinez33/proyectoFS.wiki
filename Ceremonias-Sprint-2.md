@@ -9,8 +9,19 @@ Estuvimos presentes: Carla Antonini, Cintia Osorio Duarte, Jesús Fernando Torre
 Se discute sobre los miembros activos e inactivos. Se procede a poner deadline. Se procede a la distribución entre integrantes activos en espera de la confirmación de los inactivos. Emilio-Cintia-Carla (WP), Fer-Carla (Front), JS (Yam-Fran). Queda seguir sobre BD (Ricardo- quien se sume a ayudar en lo que falte).
 
 Se modifican relaciones en Diagrama ER (medida-producto). Se deciden sumar instrucciones insert y select en la parte de BD (archivo SQL) Se decide cerrar video en forma grupal mediante reunión en Meet.
-**Lunes 7/10/22** 
+
+**Lunes 7/11/22** 
 Se decidio el hosting a utilizar y su posterior contratacion, se da acceso a miembros.
 
+**Miercoles 9/11/22**
+Realizamos un meet de 20 a 21 horas, para ultimar detalles del cierre del sprint 2, estuvimos presentes Carla Antonini, Cintia Osorio Duarte, Jesús Fernando Torres, Ricardo Apfelbaum, Yamila Cáceres, Francisco Martinez, Emilio Vera y  Daniela Schejtman.
+
+Se mostro el sitio wordress de la empresa dia 256 se toman las siguientes sugerencias para definir el color y fuente que seran utilizados dentro del mismo con participacion de todos los miembros del grupo, se define  agregar la seccion de cv de cada miembro el link de linkedin o  el github personal. 
+
+Se hablo como hacer el video para mostrar lo que hicimos hasta el momento se hara videos individuales o grupales de acuerdo a la disponibilidad de cada uno y luego unirlos.
+
+Se acordo comunicarse con un miembro del grupo que  esta ausente.
+En el grupo de whatsapp se actualizo datos para dar  permiso para el uso del wordpress. Se recordo hacer commit en el repositorio grupal a todos los miembros.
+ 
 
 ## Retrospective meeting
