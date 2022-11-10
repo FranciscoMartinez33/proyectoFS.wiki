@@ -14,7 +14,8 @@ Se modifican relaciones en Diagrama ER (medida-producto). Se deciden sumar instr
 Se decidio el hosting a utilizar y su posterior contratacion, se da acceso a miembros.
 
 **Miercoles 9/11/22**
-Realizamos un meet de 20 a 21 horas, para ultimar detalles del cierre del sprint 2, estuvimos presentes Carla Antonini, Cintia Osorio Duarte, Jesús Fernando Torres, Ricardo Apfelbaum, Yamila Cáceres, Francisco Martinez, Emilio Vera y  Daniela Schejtman.
+
+Se realizo un meet de 20 a 21 horas, para ultimar detalles del cierre del sprint 2, estuvimos presentes Carla Antonini, Cintia Osorio Duarte, Jesús Fernando Torres, Ricardo Apfelbaum, Yamila Cáceres, Francisco Martinez, Emilio Vera y  Daniela Schejtman.
 
 Se mostro el sitio wordress de la empresa dia 256 se toman las siguientes sugerencias para definir el color y fuente que seran utilizados dentro del mismo con participacion de todos los miembros del grupo, se define  agregar la seccion de cv de cada miembro el link de linkedin o  el github personal. 
 
