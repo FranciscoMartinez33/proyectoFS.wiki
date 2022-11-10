@@ -22,6 +22,7 @@ Se mostro el sitio wordress de la empresa dia 256 se toman las siguientes sugere
 Se hablo como hacer el video para mostrar lo que hicimos hasta el momento se hara videos individuales o grupales de acuerdo a la disponibilidad de cada uno y luego unirlos.
 
 Se acordo comunicarse con un miembro del grupo que  esta ausente.
+
 En el grupo de whatsapp se actualizo datos para dar  permiso para el uso del wordpress. Se recordo hacer commit en el repositorio grupal a todos los miembros.
  
 
