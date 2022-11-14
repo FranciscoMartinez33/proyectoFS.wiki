@@ -8,7 +8,7 @@ Se discute sobre los miembros activos e inactivos. Se procede a poner deadline. 
 Se modifican relaciones en Diagrama ER (medida-producto). Se deciden sumar instrucciones insert y select en la parte de BD (archivo SQL) Se decide cerrar video en forma grupal mediante reunión en Meet.
 ## Dailies
 
-**Sábado 05/10/22** 15:30 A 16:30
+**Sábado 05/11/22** 15:30 A 16:30
 
 Se realiza el planing meeting mediante una reunion de meet entre los miembros del grupo.
 
