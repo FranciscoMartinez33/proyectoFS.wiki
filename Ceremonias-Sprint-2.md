@@ -43,3 +43,8 @@ Se acuerda que otro miembro del grupo lo edite.
 
 
 ## Retrospective meeting
+
+Hicimos un balance de todo el sprint teniendo en cuenta las dificultades que se nos presentaron.
+Lo hacemos en un resumen en un tablero que adjunto a continuacion.
+
+https://ideaboardz.com/for/Sprint2/4724392
