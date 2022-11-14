@@ -48,3 +48,9 @@ Hicimos un balance de todo el sprint teniendo en cuenta las dificultades que se 
 Lo hacemos en un resumen en un tablero que adjunto a continuacion.
 
 https://ideaboardz.com/for/Sprint2/4724392
+
+## Review
+
+Compartimos con los docentes el siguiente video a manera de Review.
+
+[Review Sprint 2 - Virtual Trends](https://youtu.be/31zBhlNqdmM)
