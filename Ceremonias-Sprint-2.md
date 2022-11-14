@@ -29,6 +29,13 @@ En el grupo de whatsapp se actualizo datos para dar  permiso para el uso del wor
 ** Jueves 10/11/22**
 Se acuerda en el grupo de whatsapp dividirse en subgrupos para hablar sobre frontend y backend para el review del Proyecto final.Se establece el dia sabado 12 a las 15 realizar un meet para grabar el video de presentacion del proyecto. 
 Se realizan consultas y evacuan dudas sobre lo que se tiene que realizar en el Wordpress.
+**Sábado 12/11/22** Se realiza el meet sobre frontend donde se determinó que diría cada uno y en qué orden.
+Se procede a grabar la primer parte del video con los miembros del grupo que están presentes. 
+Se acuerda próximo meet el día domingo para continuar con la parte de backend.
+Se reenvían permisos para WordPress a los miembros que tuvieron inconvenientes en el ingreso.
+**Domingo 13/12/22** Se realizó el meet para elaborar el segundo video del review abordando el tema de backend.
+Se acuerda que otro miembro del grupo lo edite.
+
 
 
 
