@@ -51,6 +51,7 @@ https://ideaboardz.com/for/Sprint2/4724392
 
 ## Review
 
+Lunes 14/11/22
 Compartimos con los docentes el siguiente video a manera de Review.
 
 [Review Sprint 2 - Virtual Trends](https://youtu.be/31zBhlNqdmM)
