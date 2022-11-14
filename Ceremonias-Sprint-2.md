@@ -1,5 +1,5 @@
 ## Planning meeting
-Sábado 05/10/22 15:30 A 16:30
+Sábado 05/11/22 15:30 A 16:30
 
 Estuvimos presentes: Carla Antonini, Cintia Osorio Duarte, Jesús Fernando Torres, Ricardo Apfelbaum, Yamila Cáceres, Francisco Martinez, Emilio Vera.
 
