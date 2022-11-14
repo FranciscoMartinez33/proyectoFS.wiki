@@ -37,3 +37,9 @@ Se toma conocimiento por el grupo de whatsapp que integrantes ya no siguen en el
 
 ## Retrospective meeting
 
+Realizamos el balance del Sprint 1, teniendo en cuenta las dificultades ante la falta de comunicacion de algunos miembros del grupo.
+
+Adjunto tablero sobre los temas referidos.
+
+https://ideaboardz.com/for/Sprint1/4511405
+
