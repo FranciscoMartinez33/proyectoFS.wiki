@@ -49,7 +49,7 @@ Lo hacemos en un resumen en un tablero que adjunto a continuacion.
 
 https://ideaboardz.com/for/Sprint2/4724392
 
-## Review
+## Review (Video)
 
 **Lunes 14/11/22**
 Compartimos con los docentes el siguiente video a manera de Review.
